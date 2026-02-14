@@ -1,0 +1,9 @@
+streamlit
+Pillow
+aopenai
+SpeechRecognition
+pyttsx3
+pandas
+requests
+PyAudio
+qrcode
